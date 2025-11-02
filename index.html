@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>ДАНА СЕВЕР — Новая эра психологии отношений</title>
+
+<!-- Basic meta -->
+<meta name="description" content="Дана Север — журнал о психологии отношений. Статьи о токсичных отношениях, эмоциональном выгорании и границах личности. Запусти путь к пониманию себя.">
+<meta name="theme-color" content="#07060a">
+
+<!-- Open Graph (social preview) -->
+<meta property="og:title" content="ДАНА СЕВЕР — Журнал о психологии отношений">
+<meta property="og:description" content="Новая эра психологии отношений: глубинные модели, тесты и практики от Даны Север.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/preview.png">
+<meta property="og:image:alt" content="ДАНА СЕВЕР — Журнал о психологии отношений">
+
+<!-- Twitter card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ДАНА СЕВЕР — Журнал о психологии отношений">
+<meta name="twitter:description" content="Новая эра психологии отношений — статьи, тесты, практики.">
+<meta name="twitter:image" content="assets/preview.png">
+
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="hero" role="banner" aria-label="ДАНА СЕВЕР — Журнал о психологии отношений">
+    <canvas id="shardsCanvas" aria-hidden="true"></canvas>
+    <div class="hero-overlay">
+      <div id="logo" class="logo-outline" aria-hidden="true">ДАНА СЕВЕР</div>
+      <p class="tagline">Новая эра психологии отношений — система глубинного понимания себя и партнёра</p>
+      <a class="cta" href="#publications">Запусти свой путь к пониманию себя</a>
+    </div>
+    <div id="floating-abstracts" class="abstracts" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section id="about" class="section glass" tabindex="0">
+      <h2>О психологе — Дане Север</h2>
+      <p>Дана Север — ведущая авторка и практик нового журнала о психологии отношений из будущего. Ее подход сочетает нейронаучные открытия, эмпирическую терапию и визуальные метафоры для объяснения динамики привязанности, границ и эмоционального выгорания.</p>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="publicationsTitle">
+      <h2 id="publicationsTitle">Последние публикации</h2>
+      <div class="cards" id="cards">
+        <!-- 6 карточек -->
+        <article class="card" tabindex="0">
+          <h3>Токсичные отношения: как их распознать</h3>
+          <p>Признаки, стратегии выхода и восстановление после разрушительных связей.</p>
+          <a class="read" href="#">Читать</a>
+        </article>
+        <article class="card" tabindex="0">
+          <h3>Эмоциональное выгорание в любви</h3>
+          <p>Почему любовь устаёт и что делать, чтобы вернуть энергию в отношения.</p>
+          <a class="read" href="#">Читать</a>
+        </article>
+        <article class="card" tabindex="0">
+          <h3>Границы личности: практические упражнения</h3>
+          <p>Как установить и защищать границы, не теряя близости.</p>
+          <a class="read" href="#">Читать</a>
+        </article>
+        <article class="card" tabindex="0">
+          <h3>Система "Глубина": необычные значения будущего</h3>
+          <p>Модель, сочетающая микро-рефлексы и макро-паттерны — расширение понимания привязанности.</p>
+          <a class="read" href="#">Читать</a>
+        </article>
+        <article class="card" tabindex="0">
+          <h3>Диалог кодов: язык отношений</h3>
+          <p>Как понимать невербальные сигналы и кодировать свои потребности.</p>
+          <a class="read" href="#">Читать</a>
+        </article>
+        <article class="card" tabindex="0">
+          <h3>Ритуалы восстановления после конфликтов</h3>
+          <p>Практики для пар, которые хотят восстановить доверие и близость.</p>
+          <a class="read" href="#">Читать</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="tests" class="section glass">
+      <h2>Психологические тесты</h2>
+      <p>Короткие тесты для самодиагностики: привязанность, эмоциональное выгорание, уровень границ.</p>
+      <div class="tests-grid">
+        <button class="test-btn" aria-label="Тест: Стиль привязанности">Тест: Стиль привязанности</button>
+        <button class="test-btn" aria-label="Тест: Эмоциональное выгорание">Тест: Эмоциональное выгорание</button>
+        <button class="test-btn" aria-label="Тест: Границы личности">Тест: Границы личности</button>
+      </div>
+    </section>
+
+    <section id="subscribe" class="section">
+      <h2>Подписка на рассылку</h2>
+      <p>Получайте новые статьи и тесты первыми — коротко, глубоко, по делу.</p>
+      <form id="subscribeForm" class="subscribe-form">
+        <input type="email" id="email" placeholder="Ваш email" required inputmode="email" autocomplete="email">
+        <button type="submit">Подписаться</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer glass" role="contentinfo">
+    <p>© ДАНА СЕВЕР — Журнал о психологии отношений. Все права защищены.</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
